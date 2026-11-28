@@ -1,4 +1,5 @@
 import { editorialContent } from './editorial-content.js';
+import { dailyNews20261129 } from './daily-news-2026-11-29.js';
 import { dailyNews20261128 } from './daily-news-2026-11-28.js';
 import { dailyNews20261127 } from './daily-news-2026-11-27.js';
 import { dailyTech20261127 } from './daily-tech-2026-11-27.js';
@@ -463,6 +464,7 @@ const revisedBaseArticles = baseArticles.map((article) => {
 });
 
 export const articles = [
+  ...dailyNews20261129,
   ...dailyNews20261128,
   ...dailyNews20261127,
   ...dailyTech20261127,
