@@ -716,6 +716,103 @@
     }
   },
   {
+    "id": "a851",
+    "slug": "nec-univerge-ix-ocn-map-e-outage",
+    "title": "NECルーター「UNIVERGE IX」でOCN接続障害、28日未明から通信できず 暫定復旧も恒久対策はファーム更新待ち",
+    "description": "NECは11月30日、法人向けルーター「UNIVERGE IX」シリーズでOCNのIPoE（MAP-E方式）接続ができない障害が11月28日未明から発生していると公表した。OCN側の対応で暫定的に復旧したが、恒久対策はファームウェアの更新待ちだ。",
+    "seoDescription": "NECのUNIVERGE IXシリーズでOCNのIPoE（MAP-E方式）に接続できない障害が11月28日未明から発生した。OCN側の対応で暫定復旧したが、恒久対策にはファームウェアのバージョンアップが必要で、NECは改修版の公開時期を今後公表する。",
+    "category": "security",
+    "type": "ニュース解説",
+    "tags": [
+      "NEC",
+      "UNIVERGE IX",
+      "OCN",
+      "IPoE",
+      "MAP-E"
+    ],
+    "image": "/assets/nec-univerge-ix-ocn-map-e-outage-16x9.webp",
+    "readTime": 6,
+    "featured": false,
+    "points": [
+      "NECは11月30日、UNIVERGE IXシリーズでOCNのIPoE（MAP-E方式）に接続できない障害が11月28日未明から発生していると公表した。",
+      "OCN側の協力による暫定対処で回線接続は回復し、再起動を繰り返していたルーターも自動的に復旧するという。",
+      "対象はUNIVERGE IXシリーズで、IX-RシリーズとAterm Bizシリーズは対象外。SNSでは再起動ループの報告もあった。",
+      "恒久対策にはIXシリーズのファームウェアのバージョンアップが必要で、改修版の公開時期は未定。"
+    ],
+    "sections": [
+      {
+        "heading": "NECルーター「UNIVERGE IX」でOCN接続障害、28日未明から通信できず 暫定復旧も恒久対策はファーム更新待ち",
+        "body": [
+          "日本電気（NEC）は11月30日、同社の法人向けルーター「UNIVERGE IX」シリーズで、NTTドコモビジネスが提供するOCNのIPoE接続サービス（MAP-E方式）を使った通信ができない障害が発生していると公表した。障害は11月28日未明から続いていた。NECが同日公開した障害報で明らかにした。",
+          "NECは同日中に第2報も出し、OCN側の協力による暫定対処で回線接続が回復したと伝えた。再起動を繰り返していたルーターも、回線接続が自動的に復旧するという。ただ恒久的な対処にはIXシリーズのファームウェアのバージョンアップが必要で、改修版の公開時期は決まり次第、同社のサイトで知らせるとしている。"
+        ]
+      },
+      {
+        "heading": "対象はIXシリーズ、再起動ループの報告も",
+        "body": [
+          "対象となるのは法人向け有線ルーターのUNIVERGE IXシリーズで、OCNのIPoE回線（MAP-E方式）を利用している環境だ。NECの障害報ではUNIVERGE IX-Rシリーズが対象外と明記され、小規模ビジネス向けのAterm Bizシリーズについても対象外だと、障害を伝えたブログの24Wirelessが報じている。",
+          "症状は、IXシリーズにOCNのIPoE（MAP-E方式）を設定した際に通信ができないというものだ。交流サイト（SNS）では、OCNのMAP-Eを設定したIXシリーズが再起動ループに陥った例が報告されていた。障害の広がりを示す手がかりもある。Downdetectorの日本版の集計では、OCNへの障害報告が11月28日午前8時3分に急増した。"
+        ]
+      },
+      {
+        "heading": "MAP-Eとは何か、なぜルーター側の問題になるのか",
+        "body": [
+          "MAP-Eは、IPv6のネットワークの上でIPv4の通信を運ぶための方式で、日本の光回線のIPoE接続サービスで広く使われている。利用者はIPv4のアドレスをそのまま使う感覚でインターネットにつながるが、裏側ではIPv6のパケットに包んで運ばれている。OCNのIPoE接続もこのMAP-E方式を採用している。",
+          "今回の障害でNECは、原因を「本機器の不具合による影響」とみていると説明した。回線側ではなく、ルーター側の機器の不具合が引き金になったという見立てだ。NECは当初、復旧・回避策の検討を急いでいるとして、対策が判明し次第ウェブサイトで案内するとしていた。"
+        ]
+      },
+      {
+        "heading": "OCN側の動き、暫定対処の内実",
+        "body": [
+          "暫定対処の鍵を握ったのはOCN側の対応だった。NECの第2報は「OCN側のご協力により、暫定対処がされました」と記し、再起動を繰り返していたIXシリーズについて「回線接続が自動的に復旧いたします」と説明した。利用者が手動で設定を変える必要はない、というのがNECの説明だ。",
+          "一方、OCN側では同じ11月28日に、OCN光IPoEサービス（動的IP）のメンテナンスを実施していた。NTTドコモビジネスのお客さまサポートによると、工事は11月28日午後7時から午後9時で、終了後24時間以内に10分程度の通信断が起きる。通信断はIPoEルーターの再起動で利用者の都合の良い時間に実施できるという。ただし、このメンテナンスとNECの障害との関連は確認されておらず、NECもOCN側も因果関係を公表していない。",
+          "さらにOCN光（動的IP）では11月30日午前11時25分から12月1日午前11時25分のうち10分間、通信断を伴う緊急メンテナンスも実施され、11月30日午後0時49分ごろまでに完了したと、24Wirelessが伝えている。本件との関連は不明だという。"
+        ]
+      },
+      {
+        "heading": "焦点は改修版ファームウェアの公開時期",
+        "body": [
+          "恒久対策はファームウェアの更新にかかっている。NECは改修版ファームウェアのリリーススケジュールについて「決まり次第本サイト上でご連絡いたします」としている。利用者は当面、NECの障害報のページで更新を確認する必要がある。暫定対処で接続が戻った場合でも、改修版が公開されるまでは根本的な解決にはならない。",
+          "今回の障害は、回線事業者と機器メーカーの境界で起きた不具合が、週末の利用者に直接響いた事例でもある。原因が機器側か回線側かを利用者自身が見分けるのは難しく、障害報の更新が遅れれば混乱が広がる。改修版ファームウェアの公開時期と、NECが原因の詳細をどこまで明らかにするかが、次の焦点になる。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "OCN IPoE（MAP-E方式）接続障害について : UNIVERGE IXシリーズ",
+        "publisher": "日本電気",
+        "url": "https://jpn.nec.com/univerge/ix/Info/technical-notice20261128.html"
+      },
+      {
+        "title": "【重要】OCN光IPoEサービス(動的IP)メンテナンス完了のお知らせ",
+        "publisher": "NTTドコモビジネス",
+        "url": "https://support.ntt.com/hikari-ipoe-douteki/maintenance/detail/22647/"
+      },
+      {
+        "title": "UNIVERGE IXシリーズとOCN MAP-Eで障害が発生、NECが復旧・回避策を検討中",
+        "publisher": "24Wireless",
+        "url": "https://24wireless.info/nec-univerge-ocn-map-e-trouble-202611"
+      },
+      {
+        "title": "Is OCN (Open Computer Network) down? [November 28, 2026]",
+        "publisher": "DesignTAXI Community",
+        "url": "https://community.designtaxi.com/topic/49893-is-ocn-open-computer-network-down-november-28-2026/"
+      }
+    ],
+    "images": {
+      "wide": "/assets/nec-univerge-ix-ocn-map-e-outage-16x9.webp",
+      "landscape": "/assets/nec-univerge-ix-ocn-map-e-outage-4x3.webp",
+      "square": "/assets/nec-univerge-ix-ocn-map-e-outage-1x1.webp"
+    },
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "author": "新聞・ニュース編集部",
+    "imageCredit": {
+      "label": "新聞・ニュース編集部によるイメージ",
+      "url": "/editorial-policy/"
+    }
+  },
+  {
     "id": "a825",
     "slug": "spacex-neocloud-orbital-data-centers",
     "title": "スペースX、宇宙データセンターへ AI計算設備を貸し出す「ネオクラウド」",
