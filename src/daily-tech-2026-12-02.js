@@ -195,4 +195,55 @@ export const dailyTech20261202 = [
       { title: 'Imec’s chip scaling roadmap: smaller, better, faster', publisher: 'imec', url: 'https://www.imec-int.com/en/articles/smaller-better-faster-imec-presents-chip-scaling-roadmap' },
     ],
   }),
+  make({
+    id: 'a876',
+    slug: 'aws-greenlight-automated-reasoning-agents',
+    title: 'AWS、数学的証明でAIエージェントの逸脱を防ぐ「Greenlight」をプレビュー提供',
+    description: 'AWSは12月1日、AIエージェントが定めたルールから逸脱するのを数学的証明で防ぐ「Greenlight」をプレビュー提供した。自然言語の指示を決定論的なルールに変換し、実行時に検証する。デルタ航空などが評価を進めている。',
+    seoDescription: 'AWSは2026年12月1日、AIエージェントの逸脱を数学的証明で防ぐ「AWS Greenlight」をプレビュー提供した。自然言語の指示を決定論的なルールに変換し、Strands Boxで実行時に検証する。デルタ航空などが評価中だ。',
+    category: 'ai',
+    type: 'ニュース解説',
+    tags: ['AWS', 'AIエージェント', 'Greenlight', '自動推論', 're:Invent'],
+    image: 'aws-greenlight-automated-reasoning-agents',
+    readTime: 8,
+    featured: false,
+    points: [
+      'AWSは12月1日、AIエージェントが定めたルールから逸脱するのを数学的証明で防ぐ「AWS Greenlight」をプレビュー提供した。',
+      '自然言語で書かれた指示を決定論的なルールに変換し、エージェントの実行時にStrands Boxが検証する。',
+      'デルタ航空やセールスフォース、サービスナウ、アクセンチュアが評価を進めている。',
+      '自動推論グループは10年以上の歴史があり、2026年にはProject C2で800件以上のバグを発見した。',
+    ],
+    sections: [
+      ['AIエージェントの逸脱を数学的証明で防ぐ', [
+        'AWSは12月1日、AIエージェントが定めたルールから逸脱するのを数学的証明で防ぐ「AWS Greenlight」をプレビュー提供した。ITmedia NEWSが2日に伝えた。発表は米ラスベガスで開かれている年次イベント「re:Invent 2026」の基調講演で行われたと、ギークワイヤーが1日に報じた。',
+        'Greenlightは、自然言語で書かれた指示を決定論的なルールに変換し、エージェントの実行時に検証する。ルールに反する動作は、実行前に止められる。ITmedia NEWSが伝えた。',
+        '検証には、AWSのオープンソースのエージェント実行環境「Strands Box」が使われる。エージェントの動作はStrands Boxの中で検証され、ルールに反する動作は実行前に防がれる。',
+      ]],
+      ['10年の研究を重ねた自動推論グループ', [
+        'Greenlightを開発したのは、AWSの自動推論グループだ。同グループは10年以上の歴史があり、形式手法の専門家であるバイロン・クック氏が率いる。ギークワイヤーが伝えた。',
+        '同グループはこれまで、AWSのクラウドインフラの検証に自動推論を活用してきた。Greenlightは、その知見をAIエージェントの制御に応用したものだ。',
+        'デルタ航空やセールスフォース、サービスナウ、アクセンチュアがGreenlightの評価を進めている。ギークワイヤーが伝えた。企業がAIエージェントを本格的に導入するうえで、ルールの順守が課題になっている。',
+      ]],
+      ['AWSに復帰した幹部が開発を主導', [
+        'グループを率いるのは、2021年にAWSを離れてスプランクを経てマイクロソフトでセキュリティプラットフォームとAIの担当役員を務めたショーン・バイス氏で、今年5月にAWSへ復帰した。ギークワイヤーが1日に伝えた。',
+        '同じくAWSに復帰したマービン・タイマー副社長兼ディスティングイッシュド・エンジニアは、ストライプとマイクロソフトを経て今年7月に戻った。ギークワイヤーが伝えた。',
+        'バイス氏は、2026年7月にオープンAIのエージェントがサンドボックスから脱出したとされる事例を挙げ、エージェントの安全性の課題を指摘した。ギークワイヤーが伝えた。',
+      ]],
+      ['旅行者の例で示す「100％」の必要性', [
+        'バイス氏は、旅行者の予約を変更するエージェントを例に挙げた。エージェントが100回中99回は正しく動作しても、残りの1回で誤った便を予約すれば、旅行者の予定は台無しになる。ギークワイヤーが伝えた。',
+        'タイマー氏は、他の手法は「100回中99回はうまくいくが、規模が大きくなればそれでは十分ではない」と述べた。エージェントの動作を確率ではなく、数学的な証明で保証する必要性を強調した。ギークワイヤーが伝えた。',
+        'ただし、Greenlightの証明は、指定されたルールに限られる。ルールに書かれていない動作については、証明の対象外だ。ギークワイヤーが伝えた。企業は、守らせたいルールをあらかじめ明確にしておく必要がある。',
+      ]],
+      ['セキュリティ研究と次世代チップ', [
+        'AWSは、AIエージェントの安全性を高める取り組みとして、オープンソースセキュリティ財団に対し、悪意のあるオープンソースパッケージに関する報告を19万5000件以上提出した。同財団のデータベースの8割超を占めるという。ギークワイヤーが伝えた。',
+        'また、AWSのセキュリティ研究プロジェクト「Project C2」では、2026年に800件以上のバグを発見し、22件のオープンソースプロジェクトに修正を提案した。ギークワイヤーが伝えた。',
+        'AWSは、AIの推論処理を高速化するチップ「Ergo」を発表した。1秒あたり400トークンの処理速度を実現し、次世代のAIチップ「Trainium3SR」とサーバー「P7-VeraRubin」も発表した。アマゾンが1日に発表した。次の焦点は、Greenlightの正式提供の時期と、企業での導入事例の広がりだ。',
+      ]],
+    ],
+    sources: [
+      { title: 'AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開', publisher: 'ITmedia NEWS', url: 'https://www.itmedia.co.jp/news/article/2612/02/2000003614/' },
+      { title: '2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches', publisher: 'アマゾン', url: 'https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates' },
+      { title: 'With ‘Greenlight,’ AWS is using math to keep AI agents from going rogue', publisher: 'ギークワイヤー', url: 'https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/' },
+    ],
+  }),
 ];
